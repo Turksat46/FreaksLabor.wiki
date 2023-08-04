@@ -6,3 +6,5 @@ The system can send restricted and only user-relevant data to other devices such
 **THE UID WILL ALWAYS BE SENT IF THE FEATURE IS ENABLED AND ACTIVE!!!** 
 
 # FreaksMesh
+FreaksMesh allows an offline user to always get the newest data from another device, that is connected to the internet
+Data such as name and bio can be really important to get to know a new person that is around 
